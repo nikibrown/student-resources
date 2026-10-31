@@ -8,6 +8,11 @@ body {
     font-family: Monaco, "Bitstream Vera Sans Mono", "Lucida Console", Terminal, monospace;
 }
 
+a.hidden-link {
+    color: #fff!important;
+    text-decoration: none!important;
+}
+
 /* General & 'Reset' Stuff */
 
 .container {
