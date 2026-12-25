@@ -2,3 +2,4 @@ title: Student Resources
 baseurl: /student-resources # site is served at nikibrown.github.io/student-resources
 exclude:
   - README.md
+port: 4001 # 4000 is taken by the Local app
